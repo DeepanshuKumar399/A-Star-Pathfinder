@@ -86,7 +86,7 @@ function App() {
               A* Algorithm · OpenStreetMap
             </div>
             <h1>Real-World Route Finder</h1>
-            <p>Powered by OSRM routing engine &amp; Nominatim geocoding</p>
+            <p>Powered by OSRM routing engine & Nominatim geocoding</p>
           </div>
         )}
       </header>
